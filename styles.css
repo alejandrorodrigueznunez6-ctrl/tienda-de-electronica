@@ -1,0 +1,204 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+.banner-oferta {
+    background-color: #e11d48;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.productos {
+    flex: 2;
+    min-width: 300px;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-producto {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.img-producto {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.precio {
+    font-weight: bold;
+    color: #2563eb;
+    font-size: 1.3rem;
+    margin: 8px 0;
+}
+
+.detalles-producto {
+    text-align: left;
+    padding-left: 18px;
+    font-size: 0.85rem;
+    color: #475569;
+    line-height: 1.4;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Carrito y Formulario */
+.carrito {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+#elementos-carrito {
+    list-style: none;
+    padding: 0;
+}
+
+#elementos-carrito li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.texto-oferta {
+    color: #16a34a;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.formulario-entrega {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulario-entrega input {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1eb854;
+}
+
+.btn-secundario {
+    background-color: #64748b;
+    color: white;
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+}
+
+/* Reseñas */
+.seccion-resenas {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+.contenedor-resenas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.form-resena, .lista-resenas {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-resena select, .form-resena textarea {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+.btn-resena {
+    background-color: #0f172a;
+}
+
+/* Footer Instagram */
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.btn-instagram {
+    display: inline-block;
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 8px;
+}

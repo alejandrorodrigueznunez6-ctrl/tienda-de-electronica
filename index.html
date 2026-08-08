@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda Tech ⚡</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mi Tienda Tech ⚡</h1>
+        <div class="banner-oferta">
+            🔥 <strong>OFERTA ESPECIAL:</strong> ¡Llévate 2 productos por solo <strong>$400 MXN</strong>! 🔥
+        </div>
+    </header>
+
+    <main class="contenedor">
+        
+        <section class="productos">
+            <h2>Productos Disponibles</h2>
+            <div class="grid-productos">
+                
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Smartwatch 2.01 pulgadas" class="img-producto">
+                    <h3>Smartwatch HD 2.01"</h3>
+                    <p class="precio">$250.00 MXN</p>
+                    <ul class="detalles-producto">
+                        <li>📱 Pantalla táctil gigante IPS de 2.01"</li>
+                        <li>🔋 Carga inalámbrica (Batería 250mAh)</li>
+                        <li>❤️ Sensores: Ritmo cardíaco, Oxígeno, Estrés y Sueño</li>
+                        <li>📞 Llamadas por Bluetooth y Asistente de voz IA</li>
+                        <li>🔔 Notificaciones de redes sociales</li>
+                    </ul>
+                    <button onclick="agregarAlCarrito('Smartwatch HD 2.01', 250)">Agregar al Carrito</button>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400" alt="Audífonos Inalámbricos A5 D5" class="img-producto">
+                    <h3>Audífonos Inalámbricos A5 / D5</h3>
+                    <p class="precio">$250.00 MXN</p>
+                    <ul class="detalles-producto">
+                        <li>🎵 Sonido HD con graves profundos</li>
+                        <li>📶 Conexión Bluetooth rápida y estable</li>
+                        <li>⚡ Estuche de carga compacto</li>
+                        <li>✨ Diseño ergonómico color blanco</li>
+                    </ul>
+                    <button onclick="agregarAlCarrito('Audífonos Inalámbricos A5/D5', 250)">Agregar al Carrito</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="carrito">
+            <h2>Tu Carrito 🛒</h2>
+            <ul id="elementos-carrito"></ul>
+            <h3 class="total-texto">Total: $<span id="total">0.00</span> MXN</h3>
+            <p id="descuento-aplicado" class="texto-oferta" style="display:none;">🎉 ¡Oferta combo aplicada! (2x$400 MXN)</p>
+
+            <hr>
+
+            <div class="formulario-entrega">
+                <h3>📅 Detalles de Entrega</h3>
+                <label for="fecha">Fecha preferida:</label>
+                <input type="date" id="fecha" required>
+
+                <label for="ubicacion">Ubicación / Dirección:</label>
+                <input type="text" id="ubicacion" placeholder="Ej. Calle, Colonia, Ensenada" required>
+            </div>
+
+            <button class="btn-whatsapp" onclick="enviarPedidoWhatsApp()">
+                Enviar Pedido por WhatsApp 📱
+            </button>
+
+            <button class="btn-secundario" onclick="preguntarOtrosProductos()">
+                ❓ Preguntar qué otros artículos hay
+            </button>
+        </section>
+
+    </main>
+
+    <section class="seccion-resenas">
+        <h2>⭐ Califícanos y Danos tu Opinión</h2>
+        <div class="contenedor-resenas">
+            
+            <div class="form-resena">
+                <label>Califica la atención:</label>
+                <select id="calif-atencion">
+                    <option value="5 ⭐⭐⭐⭐⭐ (Excelente)">5 ⭐⭐⭐⭐⭐ (Excelente)</option>
+                    <option value="4 ⭐⭐⭐⭐ (Buena)">4 ⭐⭐⭐⭐ (Buena)</option>
+                    <option value="3 ⭐⭐⭐ (Regular)">3 ⭐⭐⭐ (Regular)</option>
+                </select>
+
+                <label>Califica la página web:</label>
+                <select id="calif-pagina">
+                    <option value="5 ⭐⭐⭐⭐⭐ (Excelente)">5 ⭐⭐⭐⭐⭐ (Excelente)</option>
+                    <option value="4 ⭐⭐⭐⭐ (Buena)">4 ⭐⭐⭐⭐ (Buena)</option>
+                    <option value="3 ⭐⭐⭐ (Regular)">3 ⭐⭐⭐ (Regular)</option>
+                </select>
+
+                <label>Tu reseña o comentario:</label>
+                <textarea id="texto-resena" rows="3" placeholder="Escribe tu opinión aquí..."></textarea>
+
+                <button class="btn-resena" onclick="guardarResena()">Publicar Reseña</button>
+            </div>
+
+            <div class="lista-resenas" id="lista-resenas">
+                <h3>Reseñas Recientes</h3>
+                </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>💡 ¿Tienes <strong>sugerencias o fallos</strong> en la página?</p>
+        <a href="https://instagram.com/razb_15" target="_blank" class="btn-instagram">
+            Escríbeme en Instagram @razb_15 📸
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
